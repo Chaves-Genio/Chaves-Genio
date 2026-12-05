@@ -11,10 +11,10 @@
 I'm a Developer from Angola 🇦🇴, passionate about building web and mobile applications, management systems, and automation tools that drive digital transformation and solve practical, real-world challenges.
 
 - 🌐 I work mostly with Front-End and Full-Stack technologies (HTML, CSS, JavaScript, React.js, Next.js, React Native)
-- 🐳 Comfortable containerizing and deploying applications with Docker
-- 🔗 Experienced in building REST APIs and integrating them with real business workflows
-- 🌱 Focused on practical tools for sectors like agriculture, HR, and public services
-- 🚀 Currently exploring full-stack SaaS architectures and modern web integration standards
+- Comfortable containerizing and deploying applications with Docker
+- Experienced in building REST APIs and integrating them with real business workflows
+- Focused on practical tools for sectors like agriculture, HR, and public services
+- Currently exploring full-stack SaaS architectures and modern web integration standards
 
 ## Languages and Tools
 
@@ -48,12 +48,12 @@ I'm a Developer from Angola 🇦🇴, passionate about building web and mobile a
 
 | Project | Description | Tech Stack | Status |
 |---|---|---|---|
-| **[Agente-Triagem-UIGE](https://github.com/Chaves-Genio/Agente-Triagem-UIGE)** | Sistema de triagem automatizada para apoio administrativo institucional | Next.js, React, Node.js | 🚧 In Development |
+| **[Agente-Triagem-UIGE](https://github.com/Chaves-Genio/Agente-Triagem-UIGE)** | Sistema de triagem automatizada para apoio administrativo institucional | n8n, Docher, Next.js, React, Node.js | In Development |
 | **[Calconable](https://github.com/Chaves-Genio/Calconable)** | Aplicação web de cálculo e simulação configurável para uso prático do dia a dia | React.js, JavaScript, CSS3 | 🟢 Completed |
-| **[GPEU — Sistema de Gerenciamento de RH](https://github.com/Chaves-Genio/GPEU)** | Plataforma de gestão de recursos humanos: colaboradores, folha de ponto e processos internos | Next.js, React, Node.js | 🚧 In Development |
+| **[GPEU — Sistema de Gerenciamento de RH](https://github.com/Chaves-Genio/GPEU)** | Plataforma de gestão de recursos humanos: colaboradores, folha de ponto e processos internos | Next.js, React, Node.js | In Development |
 | **[Agente-Agrícola](https://github.com/Chaves-Genio/Agente-Agricola)** | Assistente digital de apoio a pequenos agricultores, com recomendações e monitorização de cultivo | React Native, JavaScript | 🟡 Planned |
 | **[DevLink-API](https://github.com/Chaves-Genio/DevLink-API)** | API REST para autenticação e gestão de utilizadores, pronta para integração noutros projetos | Node.js, Docker | 🟢 Completed |
-| **[TaskFlow-Mobile](https://github.com/Chaves-Genio/TaskFlow-Mobile)** | Aplicação mobile de gestão de tarefas e produtividade pessoal | React Native, JavaScript | 🚧 In Development |
+| **[TaskFlow-Mobile](https://github.com/Chaves-Genio/TaskFlow-Mobile)** | Aplicação mobile de gestão de tarefas e produtividade pessoal | React Native, JavaScript | In Development |
 
 ## GitHub Stats
 
